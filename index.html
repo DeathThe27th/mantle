@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MantleScope — Ecosystem Directory</title>
+  <meta name="description" content="Every live protocol on Mantle with real-time TVL. Find where the liquidity lives." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Funnel+Display:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo-wrap">
+      <div class="nav-logo">M</div>
+      <span class="nav-title">Mantle<span class="accent">Scope</span></span>
+    </div>
+  </nav>
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- HERO -->
+    <section class="hero fade">
+      <div class="hero-left">
+        <p class="hero-eyebrow">Live Ecosystem Data</p>
+        <h1 class="hero-title">Every Protocol<br><span class="gradient-text">on Mantle.</span></h1>
+        <p class="hero-sub">Real-time TVL from DeFiLlama. 12 protocols across 7 categories. Find where the liquidity is and jump straight in.</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card accent-green">
+          <div class="stat-label">Mantle Chain TVL</div>
+          <div class="stat-value" id="stat-chain-tvl">···</div>
+          <div class="stat-sub" id="stat-chain-change">—</div>
+        </div>
+        <div class="stat-card accent-blue">
+          <div class="stat-label">Protocols Listed</div>
+          <div class="stat-value" id="stat-count">12</div>
+          <div class="stat-sub" id="stat-audited">11 audited</div>
+        </div>
+        <div class="stat-card accent-yellow">
+          <div class="stat-label">Filtered TVL</div>
+          <div class="stat-value" id="stat-filtered-tvl">···</div>
+          <div class="stat-sub" id="stat-filtered-count">12 showing</div>
+        </div>
+        <div class="stat-card accent-purple">
+          <div class="stat-label">DeFi Categories</div>
+          <div class="stat-value">7</div>
+          <div class="stat-sub">asset types</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORY BAR -->
+    <section class="cat-bar-section fade">
+      <div class="cat-bar-header">Browse by category</div>
+      <div class="cat-bar" id="cat-bar"></div>
+    </section>
+
+    <!-- CONTROLS -->
+    <section class="controls fade">
+      <div class="search-wrap">
+        <span class="search-icon">&#8981;</span>
+        <input type="text" id="search-input" placeholder="Search protocols, tags, categories..." />
+      </div>
+      <select id="sort-select">
+        <option value="default">Sort: Default</option>
+        <option value="tvl-desc">TVL: High to Low</option>
+        <option value="tvl-asc">TVL: Low to High</option>
+      </select>
+    </section>
+
+    <!-- FILTER PILLS -->
+    <section class="pills-section fade" id="pills"></section>
+
+    <!-- RESULTS META -->
+    <div class="results-meta">
+      <span id="results-count">Showing <strong class="accent">12</strong> of 12 protocols</span>
+      <span id="live-status" class="live-status hidden">
+        <span class="live-dot"></span> Live
+      </span>
+    </div>
+
+    <!-- GRID -->
+    <div class="grid" id="grid"></div>
+
+    <!-- FOOTER -->
+    <footer>
+      <span>TVL data via <a href="https://defillama.com" target="_blank" rel="noopener noreferrer">DeFiLlama</a> — refreshed on load</span>
+      <span>Built for the Mantle community</span>
+    </footer>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
